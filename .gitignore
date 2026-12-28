@@ -1,0 +1,17 @@
+# Docs (PDFs)
+docs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+PROJECT_CONTEXT.md

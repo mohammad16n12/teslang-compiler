@@ -1,0 +1,29 @@
+def find(A as array, n as int) -> int
+{
+    let k : int;
+    let j : int = 0;
+    let f : float = 1;
+    loop (i from 0 to length(A))
+    {
+        if (n == k)
+        {
+            return j;
+        }
+        j = x + 1;
+    }
+    return -1;
+}
+
+def main() -> void
+{
+    let A : int;
+    let a : int = 5;
+    A = list(3);
+    A[0] = 1;
+    A[1] = 2;
+    A[2] = 3;
+    print(find(A, a));
+    print(find(A));
+    print(find(a, A));
+    return A;
+}

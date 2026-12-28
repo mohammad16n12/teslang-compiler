@@ -1,0 +1,15 @@
+def sum(numlist as array) -> int
+{
+    let result : int = 0;
+    loop (i from 0 to length(numlist))
+    {
+        /* this is
+        /* a nested */
+        Comment */
+        if (i < 5)
+        {
+            result = result + numlist[i];
+        }
+    }
+    return result;
+}
